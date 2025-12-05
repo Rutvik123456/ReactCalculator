@@ -1,0 +1,14 @@
+
+.buttonContainer{
+  margin: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.button{
+margin: 4px;
+height: 60px;
+width: 60px;
+
+}
